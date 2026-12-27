@@ -13,7 +13,7 @@ description: >
 footer_text: >
   © Boris Bonev. Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>
   and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
-keywords: boris bonev, ml-research, scientific-computing, research-scientist  # add your own keywords or leave empty
+keywords: Boris Bonev, scientific machine learning, numerics of machine learning, neural operators, numerical analysis, AI for weather and climate, École Polytechnique, CMAP  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png  # site icon in assets/img/ (from 3D surface plot)
@@ -60,7 +60,11 @@ max_width: 800px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+# Used in the Schema.org description of the site owner.
+job_title: Monge Assistant Professor in Applied Mathematics
+affiliation_name: École Polytechnique
+affiliation_url: https://www.polytechnique.edu/en
 og_image: # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
@@ -208,6 +212,13 @@ kramdown:
 include: ['_pages', 'files', 'blog']
 exclude:
   - bin
+  - CONTENT.md
+  - CONTRIBUTING.md
+  - Dockerfile
+  - docker-compose.yml
+  - LICENSE
+  - purgecss.config.js
+  - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
@@ -317,6 +328,9 @@ filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, select
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
 max_author_limit: 3  # leave blank to always show all authors
 more_authors_animation_delay: 10  # more authors are revealed on click using animation; smaller delay means faster animation
+
+# Show a "Bib" button (copyable BibTeX) on every publication, not only entries with bibtex_show={true}.
+enable_bibtex_button: true
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.
 enable_publication_thumbnails: true

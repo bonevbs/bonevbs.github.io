@@ -214,26 +214,48 @@
         {%- capture link -%}https://www.zotero.org/{{ site.zotero_username }}{%- endcapture -%}
         {%- assign sameaslinks = sameaslinks | push: link -%}
     {%- endif -%}
-    {%- if sameaslinks != blank -%}
-        {%- assign sameaslinks = sameaslinks | split: "" -%}
-    {%- endif -%}
+    {%- assign person_name = site.first_name | append: " " | append: site.last_name -%}
+    {%- assign home_url = "/" | prepend: site.baseurl | prepend: site.url -%}
+    {%- assign schema_url = page.url | prepend: site.baseurl | prepend: site.url | remove_first: "index.html" -%}
+    {%- assign schema_description = page.description | default: site.description | strip_newlines | strip -%}
+    {%- capture person_id -%}{{ home_url }}#person{%- endcapture %}
 
     <script type="application/ld+json">
     {
-        "author":
-        {
+        "@context": "https://schema.org",
+{%- if page.url == "/" %}
+        "@type": "ProfilePage",
+        "url": {{ schema_url | jsonify }},
+        "name": {{ person_name | jsonify }},
+        "mainEntity": {
             "@type": "Person",
-            "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}"
-        },
-        "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-        "@type": "{%- if is_blog_post -%}BlogPosting{%- else -%}WebSite{%- endif -%}",
-        "description": "{%- if page.description -%}{{ page.description }}{%- else if site.description -%}{{ site.description }}{%- endif -%}",
-        "headline": "{%- if page.title -%}{{ page.title }}{%- else -%}{{ site.title }}{%- endif -%}",
-        {% if sameaslinks != blank -%}
-        "sameAs": {{ sameaslinks }},
-        {%- endif %}
-        "name": "{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}",
-        "@context": "https://schema.org"
+            "@id": {{ person_id | jsonify }},
+            "name": {{ person_name | jsonify }},
+            "url": {{ home_url | jsonify }},
+            "description": {{ schema_description | jsonify }},
+            "jobTitle": {{ site.job_title | jsonify }},
+            "affiliation": {
+                "@type": "CollegeOrUniversity",
+                "name": {{ site.affiliation_name | jsonify }},
+                "url": {{ site.affiliation_url | jsonify }}
+            },
+            "sameAs": {{ sameaslinks | jsonify }}
+        }
+{%- else %}
+        "@type": "{%- if page.layout == "post" -%}BlogPosting{%- else -%}WebPage{%- endif -%}",
+        "url": {{ schema_url | jsonify }},
+        "name": {{ page.title | default: person_name | jsonify }},
+        {% if page.layout == "post" -%}
+        "headline": {{ page.title | default: person_name | jsonify }},
+        {% endif -%}
+        "description": {{ schema_description | jsonify }},
+        "author": {
+            "@type": "Person",
+            "@id": {{ person_id | jsonify }},
+            "name": {{ person_name | jsonify }},
+            "url": {{ home_url | jsonify }}
+        }
+{%- endif %}
     }
     </script>
 {%- endif %}

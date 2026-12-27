@@ -35,6 +35,7 @@ Thumbs.db
 
 # CV exports (local only)
 .cv_extract/
+/cv.pdf
 /cv_boris.pdf
 assets/pdf/cv_boris.pdf
 **/cv_boris.pdf

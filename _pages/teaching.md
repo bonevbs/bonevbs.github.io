@@ -6,6 +6,19 @@ nav: true
 nav_order: 5
 ---
 
-## EPFL 2017–2021
+## Institut Polytechnique de Paris
 
-Principal teaching assistant: Analysis 1 (for Physicists) (2017), Analysis 2 (for Physicists) (2017), Analysis 2 (for Electrical Engineers) (2018), Probability and Statistics (2018), Probability and Statistics (2019), Linear Algebra (for Life Sciences) (2019), Analysis 3 (for Physicists) (2020).
+- **Introduction to Deep Learning (for Mathematicians and Physicists)**, Lecturer, Spring 2027 (upcoming)
+- **Foundations of AI and Applications to the Sciences**, Instructor, Fall 2026
+
+## EPFL
+
+Principal Teaching Assistant:
+
+- **Analysis 3 (for Physicists)**, Spring 2020
+- **Linear Algebra (for Life Sciences)**, Fall 2019
+- **Probability and Statistics**, Spring 2019
+- **Probability and Statistics**, Fall 2018
+- **Analysis 2 (for Electrical Engineers)**, Spring 2018
+- **Analysis 1 (for Physicists)**, Fall 2017
+- **Analysis 2 (for Physicists)**, Spring 2017
