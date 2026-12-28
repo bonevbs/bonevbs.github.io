@@ -6,19 +6,17 @@ nav: true
 nav_order: 5
 ---
 
-## Institut Polytechnique de Paris
+## 2027
 
-- **Introduction to Deep Learning (for Mathematicians and Physicists)**, Lecturer, Spring 2027 (upcoming)
-- **Foundations of AI and Applications to the Sciences**, Instructor, Fall 2026
+{% include course_card.html url="/teaching/deep-learning/" %}
 
-## EPFL
+## Past Teaching
 
-Principal Teaching Assistant:
-
-- **Analysis 3 (for Physicists)**, Spring 2020
-- **Linear Algebra (for Life Sciences)**, Fall 2019
-- **Probability and Statistics**, Spring 2019
-- **Probability and Statistics**, Fall 2018
-- **Analysis 2 (for Electrical Engineers)**, Spring 2018
-- **Analysis 1 (for Physicists)**, Fall 2017
-- **Analysis 2 (for Physicists)**, Spring 2017
+- **Foundations of AI and Applications to the Sciences**, Instructor, Fall 2026 (IP Paris)
+- **Analysis 3 (for Physicists)**, Principal Teaching Assistant, Spring 2020 (EPFL)
+- **Linear Algebra (for Life Sciences)**, Principal Teaching Assistant, Fall 2019 (EPFL)
+- **Probability and Statistics**, Principal Teaching Assistant, Spring 2019 (EPFL)
+- **Probability and Statistics**, Principal Teaching Assistant, Fall 2018 (EPFL)
+- **Analysis 2 (for Electrical Engineers)**, Principal Teaching Assistant, Spring 2018 (EPFL)
+- **Analysis 1 (for Physicists)**, Principal Teaching Assistant, Fall 2017 (EPFL)
+- **Analysis 2 (for Physicists)**, Principal Teaching Assistant, Spring 2017 (EPFL)

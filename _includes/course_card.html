@@ -1,0 +1,11 @@
+{%- assign course = site.pages | where: "permalink", include.url | first -%}
+<a class="course-card" href="{{ course.permalink | relative_url }}">
+  <img src="{{ course.thumbnail | relative_url }}" alt="">
+  <span class="course-card-body">
+    <strong>{{ course.title }}</strong>
+    <span>{{ course.role }}, {{ course.term }} ({{ course.university }})</span>
+    {%- if course.summary %}
+    <span class="course-card-summary">{{ course.summary }}</span>
+    {%- endif %}
+  </span>
+</a>

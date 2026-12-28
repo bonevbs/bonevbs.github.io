@@ -229,3 +229,60 @@ body.sticky-bottom-footer {
 *****************************************************************************/
 
 // TODO: redefine projects layout.
+
+// Course entry with thumbnail on the teaching page
+.course-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1rem 0 2rem;
+  padding: 1rem;
+  color: var(--global-text-color);
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+
+  &:hover,
+  &:focus {
+    color: var(--global-text-color);
+    border-color: var(--global-theme-color);
+    text-decoration: none;
+
+    strong {
+      color: var(--global-theme-color);
+    }
+  }
+
+  img {
+    flex: 0 0 200px;
+    width: 200px;
+    border-radius: 4px;
+  }
+
+  .course-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    text-align: left;
+    hyphens: manual;
+    -webkit-hyphens: manual;
+  }
+
+  strong {
+    font-size: 1.2rem;
+  }
+
+  .course-card-summary {
+    color: var(--global-text-color-light);
+  }
+
+  @media (max-width: 576px) {
+    flex-direction: column;
+    align-items: flex-start;
+
+    img {
+      flex: none;
+      width: 100%;
+    }
+  }
+}
