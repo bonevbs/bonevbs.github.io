@@ -38,7 +38,15 @@
         <!-- Entry bib key -->
         <div id="{{entry.key}}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
         <!-- Title -->
-        <div class="title">{{entry.title}}</div>
+        {%- assign title_href = entry.html -%}
+        {%- if title_href == nil and entry.arxiv -%}
+          {%- assign title_href = entry.arxiv | prepend: 'https://arxiv.org/abs/' -%}
+        {%- elsif title_href == nil and entry.eprint -%}
+          {%- assign title_href = entry.eprint | prepend: 'https://arxiv.org/abs/' -%}
+        {%- elsif title_href == nil and entry.pdf contains '://' -%}
+          {%- assign title_href = entry.pdf -%}
+        {%- endif -%}
+        <div class="title">{% if title_href %}<a href="{{ title_href }}">{{entry.title}}</a>{% else %}{{entry.title}}{% endif %}</div>
         <!-- Author -->
         <div class="author">
         {% assign author_array_size = entry.author_array | size %}

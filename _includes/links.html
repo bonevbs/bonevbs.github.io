@@ -1,0 +1,6 @@
+{%- comment -%} Row of link buttons, e.g. {% raw %}{% include links.html code="https://..." docs="https://..." paper="https://..." %}{% endraw %} {%- endcomment -%}<span class="links">  {%- if include.code %}<a href="{{ include.code | relative_url }}" class="btn btn-sm z-depth-0" role="button">Code</a>{% endif -%}
+  {%- if include.docs %}<a href="{{ include.docs | relative_url }}" class="btn btn-sm z-depth-0" role="button">Docs</a>{% endif -%}
+  {%- if include.paper %}<a href="{{ include.paper | relative_url }}" class="btn btn-sm z-depth-0" role="button">Paper</a>{% endif -%}
+  {%- if include.thesis %}<a href="{{ include.thesis | relative_url }}" class="btn btn-sm z-depth-0" role="button">Thesis</a>{% endif -%}
+  {%- if include.slides %}<a href="{{ include.slides | relative_url }}" class="btn btn-sm z-depth-0" role="button">Slides</a>{% endif -%}
+  {%- if include.exercises %}<a href="{{ include.exercises | relative_url }}" class="btn btn-sm z-depth-0" role="button">Exercises</a>{% endif -%}</span>

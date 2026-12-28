@@ -1,0 +1,20 @@
+{%- comment -%} Course entry in the style of the publications list. {%- endcomment -%}
+{%- assign course = site.pages | where: "permalink", include.url | first -%}
+<div class="publications courses">
+  <ol class="bibliography">
+    <li>
+      <div class="row">
+        <div class="col-sm-2 preview">
+          <a href="{{ course.permalink | relative_url }}" tabindex="-1" aria-hidden="true"><img class="preview z-depth-1 rounded" src="{{ course.thumbnail | relative_url }}" alt=""></a>
+        </div>
+        <div class="col-sm-8">
+          <div class="title"><a href="{{ course.permalink | relative_url }}">{{ course.title }}</a></div>
+          <div class="author">{{ course.role }}, {{ course.term }} ({{ course.university }})</div>
+          {%- if course.summary %}
+          <div class="periodical">{{ course.summary }}</div>
+          {%- endif %}
+        </div>
+      </div>
+    </li>
+  </ol>
+</div>

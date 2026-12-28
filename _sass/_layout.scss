@@ -19,6 +19,7 @@ body.fixed-top-nav {
 
 body.sticky-bottom-footer {
   // Remove padding below footer.
+  min-height: 100vh;
   padding-bottom: 0;
 }
 
@@ -211,6 +212,10 @@ body.sticky-bottom-footer {
   .about-full-width {
     clear: both;
     padding-top: 1.5rem;
+
+    > h2 {
+      margin-top: 0.75rem;
+    }
   }
 }
 
@@ -230,59 +235,48 @@ body.sticky-bottom-footer {
 
 // TODO: redefine projects layout.
 
-// Course entry with thumbnail on the teaching page
-.course-card {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  margin: 1rem 0 2rem;
-  padding: 1rem;
-  color: var(--global-text-color);
-  background-color: var(--global-card-bg-color);
-  border: 1px solid var(--global-divider-color);
-  border-radius: 6px;
+// Course and blog entries reuse the publications list
+.publications.courses,
+.publications.posts {
+  margin-top: 1rem;
 
-  &:hover,
-  &:focus {
-    color: var(--global-text-color);
-    border-color: var(--global-theme-color);
-    text-decoration: none;
-
-    strong {
-      color: var(--global-theme-color);
-    }
-  }
-
-  img {
-    flex: 0 0 200px;
-    width: 200px;
-    border-radius: 4px;
-  }
-
-  .course-card-body {
-    display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
+  .title,
+  .author,
+  .periodical {
     text-align: left;
-    hyphens: manual;
-    -webkit-hyphens: manual;
+  }
+}
+
+.publications.courses img.preview {
+  aspect-ratio: 16 / 10;
+}
+
+.publications.posts {
+  ol.bibliography li {
+    margin-bottom: 1.5rem;
   }
 
-  strong {
-    font-size: 1.2rem;
-  }
-
-  .course-card-summary {
+  .entry-date a,
+  .post-tags,
+  .post-tags a {
     color: var(--global-text-color-light);
+
+    &:hover {
+      text-decoration: none;
+    }
   }
 
-  @media (max-width: 576px) {
-    flex-direction: column;
-    align-items: flex-start;
+  .entry-date a:hover,
+  .post-tags a:hover {
+    color: var(--global-theme-color);
+  }
 
-    img {
-      flex: none;
-      width: 100%;
-    }
+  .post-tags {
+    margin: 0;
+    padding: 0.25rem 0 0;
+  }
+
+  .post-tags a {
+    margin-right: 0.75rem;
   }
 }

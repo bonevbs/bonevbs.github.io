@@ -53,7 +53,7 @@ Order is fixed in [`_includes/selected_papers.html`](_includes/selected_papers.h
 
 ## Courses / teaching
 
-Edit the course list directly in [`_pages/teaching.md`](_pages/teaching.md). For a course with its own page, copy [`_pages/deep-learning.md`](_pages/deep-learning.md), change its fields (including `permalink`), and add `{% include course_card.html url="/teaching/your-course/" %}` to the teaching page. Link slides and exercises next to each topic in the lecture list. Legacy per-course files may remain in `_teaching/` for reference but are not rendered on the site.
+Edit the course list directly in [`_pages/teaching.md`](_pages/teaching.md). For a course with its own page, copy [`_pages/deep-learning.md`](_pages/deep-learning.md), change its fields (including `permalink`), and add `{% include course.html url="/teaching/your-course/" %}` to the teaching page. Set `thumbnail` to a 16:10 image, such as the first slide. Link slides and exercises next to each topic in the lecture list with `{% include links.html slides="/files/teaching/your-course/lecture01.pdf" exercises="/files/teaching/your-course/exercises01.pdf" %}`. The same include makes the Code, Docs and Paper buttons on the software page. Legacy per-course files may remain in `_teaching/` for reference but are not rendered on the site.
 
 ## Blog posts
 

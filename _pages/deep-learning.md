@@ -4,15 +4,16 @@ permalink: /teaching/deep-learning/
 title: Deep Learning from Theory to Practice
 nav: false
 
-# Shown on the course card on the teaching page
+# Shown in the course entry on the teaching page
 role: Lecturer
 term: Spring 2027
 university: École Polytechnique
 summary: An introduction to deep learning.
+# 16:10 image, e.g. the first slide
 thumbnail: /assets/img/teaching/deep-learning.svg
 
 # Slides and exercises: put PDFs in files/teaching/deep-learning/ and link them after the topic, e.g.
-# 1. Learning from data ([slides](/files/teaching/deep-learning/lecture01.pdf), [exercises](/files/teaching/deep-learning/exercises01.pdf))
+# 1. Learning from data {% include links.html slides="/files/teaching/deep-learning/lecture01.pdf" exercises="/files/teaching/deep-learning/exercises01.pdf" %}
 ---
 
 **École polytechnique, APM_52183_EP**<br>

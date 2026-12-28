@@ -6,11 +6,11 @@ nav: true
 nav_order: 5
 ---
 
-## 2027
+## Current Courses
 
-{% include course_card.html url="/teaching/deep-learning/" %}
+{% include course.html url="/teaching/deep-learning/" %}
 
-## Past Teaching
+## Past Courses
 
 - **Foundations of AI and Applications to the Sciences**, Instructor, Fall 2026 (IP Paris)
 - **Analysis 3 (for Physicists)**, Principal Teaching Assistant, Spring 2020 (EPFL)
